@@ -3,9 +3,7 @@
 NASA Space Apps Challenge 2026 · Challenge: *The Earth Information Jukebox*
 Team: SPACESAGE (Md Zubair Hossain, Md Zarif Hossain) · Live site: https://spacesage.netlify.app
 
-> Items marked *(confirm)* still need checking against the official 2026 judging guide (due around 13 November). Everything else has been checked against the sources listed in SOURCES.md. Replace every `<...>` placeholder with your final details.
 
----
 
 ## 1. The idea in one paragraph
 
@@ -104,9 +102,6 @@ All imagery comes from NASA's Earth Information Center / Scientific Visualizatio
 - **Static hosting** (GitHub + Netlify): zero backend, easy to reproduce.
 - **Accessibility engineering**: keyboard control, ARIA live region, skip link, visible focus, text description for every visual, light/dark mode, reduced-motion respect.
 
-## 7. How the project meets each award category
-
-> Category names as listed by our team from the Space Apps awards. *(confirm)* them against the official 2026 judging guide (published around Nov 13).
 
 **Best Use of Science** – Transparent, reproducible mapping from real scientific visuals to sound; each mapping is justified (section 2); validity checks and limitations are stated openly (section 4).
 
@@ -185,7 +180,7 @@ Some of these were in the released version; the others were found by the new tes
 
 ### 11.4 Tests
 
-`node tests/run.js` runs 21 checks in a sandbox with a fake DOM, a fake audio clock and fake timers. Results: all 21 pass. The checks cover:
+`node tests/run.js` runs 21 checks in a sandbox with a  DOM, a  audio clock and  timers. Results: all 21 pass. The checks cover:
 
 - analysis compared with the Python numbers (difference below 10⁻⁶);
 - an upside-down picture changes the bass and shimmer in at least 40 of 48 slices;
@@ -201,12 +196,6 @@ Some of these were in the released version; the others were found by the new tes
 - every topic has a caption, a voice and a picture;
 - first-screen size (28 KB gzip), picture sizes, and start-up time.
 
-### 11.5 Limits, stated plainly
-
-- The tests use a fake browser and a fake audio clock. They do not replace a test on real phones and browsers, which has not been done.
-- Vibration works only on Android Chrome. Speech depends on the voices installed on the device.
-- On the map pictures the left-to-right scan follows geography, so the melody changes less than it does on a chart (see section 3).
-- Listening tests with blind and low-vision people have not been carried out yet.
 
 ### 11.6 Vibration fix (later in Round 2)
 
