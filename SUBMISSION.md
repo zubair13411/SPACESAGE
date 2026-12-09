@@ -23,10 +23,5 @@ List the exact EIC / SVS pages (copy from SOURCES.md).
 
 **Links**
 - Live site: https://spacesage.netlify.app
-- Source code: https://github.com/<your-username>/spacesage
-- Demo video: <paste the YouTube link here>
-
-**What's next**
-Real-time frames from EIC dashboards, user-adjustable instruments, stereo position by latitude, tactile/haptic output.
-
-**Round 2 additions:** story mode (all six topics in order, with captions), export of any melody as a WAV file, a signal view that shows the three sound layers and a moving playhead, spoken description, and Android vibration. The scheduler uses a lookahead design, so timing does not drift. All 21 automated checks pass, and the first screen is about 27 KB.
+- Source code: https://github.com/zubair13411/SPACESAGE
+- Spacesage présentation : https://drive.google.com/file/d/1o2a5kY4N11CbRq52AI0fSClJMgjtAG_C/view?usp=sharing
